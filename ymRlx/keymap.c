@@ -18,7 +18,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     KC_TRANSPARENT, KC_Q,           KC_W,           KC_F,           KC_P,           KC_G,                                           KC_J,           KC_L,           KC_U,           KC_Y,           KC_QUOTE,       KC_TRANSPARENT, 
     KC_TRANSPARENT, MT(MOD_LALT, KC_A),KC_R,           MT(MOD_LSFT, KC_S),MT(MOD_LCTL, KC_T),KC_D,                                           KC_H,           MT(MOD_RCTL, KC_N),MT(MOD_RSFT, KC_E),KC_I,           MT(MOD_RALT, KC_O),KC_TRANSPARENT, 
     KC_TRANSPARENT, MT(MOD_LGUI, KC_Z),KC_X,           KC_C,           KC_V,           KC_B,                                           KC_K,           KC_M,           KC_COMMA,       KC_DOT,         KC_QUES,        KC_TRANSPARENT, 
-                                                    MO(1),          KC_TRANSPARENT,                                 KC_ENTER,       KC_SPACE
+                                                    MO(1),          QK_REPEAT_KEY,                                 KC_ENTER,       KC_SPACE
   ),
   [1] = LAYOUT_voyager(
     KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, 
