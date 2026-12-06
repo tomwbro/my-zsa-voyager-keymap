@@ -11,11 +11,11 @@ enum custom_keycodes {
 
 
 
-#define DUAL_FUNC_0 LT(3, KC_F23)
-#define DUAL_FUNC_1 LT(14, KC_3)
-#define DUAL_FUNC_2 LT(3, KC_R)
-#define DUAL_FUNC_3 LT(1, KC_F19)
-#define DUAL_FUNC_4 LT(1, KC_D)
+#define DUAL_FUNC_0 LT(7, KC_Y)
+#define DUAL_FUNC_1 LT(7, KC_U)
+#define DUAL_FUNC_2 LT(3, KC_F18)
+#define DUAL_FUNC_3 LT(2, KC_A)
+#define DUAL_FUNC_4 LT(10, KC_7)
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [0] = LAYOUT_voyager(
@@ -23,12 +23,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     KC_TRANSPARENT, KC_Q,           KC_W,           KC_F,           KC_P,           KC_G,                                           KC_J,           KC_L,           KC_U,           KC_Y,           KC_QUOTE,       KC_TRANSPARENT, 
     KC_TRANSPARENT, MT(MOD_LALT, KC_A),KC_R,           MT(MOD_LSFT, KC_S),MT(MOD_LCTL, KC_T),KC_D,                                           KC_H,           MT(MOD_RCTL, KC_N),MT(MOD_RSFT, KC_E),KC_I,           MT(MOD_RALT, KC_O),KC_TRANSPARENT, 
     KC_TRANSPARENT, MT(MOD_LGUI, KC_Z),KC_X,           KC_C,           KC_V,           KC_B,                                           KC_K,           KC_M,           DUAL_FUNC_0,    DUAL_FUNC_1,    DUAL_FUNC_2,    KC_TRANSPARENT, 
-                                                    MO(1),          KC_TRANSPARENT,                                 KC_ENTER,       KC_SPACE
+                                                    MO(1),          KC_TRANSPARENT,                                 KC_ENTER,       LT(1, KC_SPACE)
   ),
   [1] = LAYOUT_voyager(
     KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, 
     KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, RCTL(KC_BSPC),  KC_UP,          KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, 
-    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_PAGE_UP,     DUAL_FUNC_3,    KC_DOWN,        DUAL_FUNC_4,    KC_TRANSPARENT, KC_TRANSPARENT, 
+    KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_LEFT_SHIFT,  LCTL(KC_T),     KC_TRANSPARENT,                                 KC_PAGE_UP,     DUAL_FUNC_3,    KC_DOWN,        DUAL_FUNC_4,    KC_TRANSPARENT, KC_TRANSPARENT, 
     KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_PGDN,        RCTL(RSFT(KC_TAB)),KC_TRANSPARENT, RCTL(KC_TAB),   KC_TRANSPARENT, KC_TRANSPARENT, 
                                                     KC_TRANSPARENT, KC_TRANSPARENT,                                 KC_TRANSPARENT, KC_TRANSPARENT
   ),
