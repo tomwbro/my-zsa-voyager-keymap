@@ -1,7 +1,10 @@
 {
     "modules": [
         "zsa/oryx",
-        "zsa/defaults",
-        "getreuer/cyclotab"
+        "getreuer/cyclotab",
+        "zsa/navigator_trackball",
+        "zsa/navigator_trackpad",
+        "zsa/automouse",
+        "zsa/defaults"
     ]
 }
